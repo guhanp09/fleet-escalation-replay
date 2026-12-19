@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A decision brief comparing seven fleet escalation policies on Google's public 2011 cluster trace. Change the queue policy and inspect the trade-off.">
+<title>Fleet escalation replay · Guhan Purushothaman</title>
+<link rel="stylesheet" href="style.css"><script src="view.js" defer></script>
+</head>
+<body>
+<header><div class="wrap row"><b>Guhan Purushothaman</b><nav><a href="#evidence">Agent replay</a><a href="https://github.com/guhanp09/fleet-escalation-replay">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<div class="label">Fleet operations &nbsp; / &nbsp; Independent decision brief</div>
+<h1>When should a machine leaving the cluster trigger a review?</h1>
+<p class="lead">Test a 20-minute wait for isolated removals. Alert earlier when many machines leave together. In the last 15 days of the trace, this policy would open <strong>1,601 reviews instead of 5,077</strong> while flagging every prolonged absence within 20 minutes.</p>
+<p class="scope">Historical Google cluster data from May 2011 · Simulated review policy · No production deployment</p>
+
+<section aria-labelledby="compare">
+<div class="row"><h2 id="compare">Compare escalation rules</h2><label>Trace period <select id="period"><option value="later">Days 15–29</option><option value="first">Days 1–14</option></select></label></div>
+<div id="rules" role="group" aria-label="Select escalation rule"></div>
+<div id="attention" role="status">Loading replay data…</div>
+<div class="layout">
+<div>
+<h3>Reviews opened</h3>
+<div class="metric" id="count">—</div>
+<div class="strip" id="stack"><span></span><span></span></div>
+<p class="key"><span id="individual"></span><span id="burst"></span></p>
+</div>
+<div>
+<h3>Prolonged absences flagged in time</h3>
+<div class="metric" id="coverage">—</div>
+<div class="strip" id="deadline"><span></span></div>
+<p id="late"></p>
+</div></div>
+<figure><figcaption>Daily review openings <span><i></i> Immediate &nbsp; <i></i> Selected rule</span></figcaption>
+<div id="plot" aria-hidden="true"></div>
+<div id="peak"></div>
+<details><summary>Show daily counts</summary><div class="scroll"><table><thead><tr><th>Day</th><th>Immediate</th><th>Selected</th><th>On time</th></tr></thead><tbody id="days"></tbody></table></div></details></figure>
+<p class="method" id="method"></p>
+</section>
+
+<section id="evidence" aria-labelledby="agent-title">
+<div class="label">Recorded tool calls &nbsp; / &nbsp; Google ADK and Qwen3</div>
+<h2 id="agent-title">Ask the operations analyst</h2>
+<p>Choose a question from a local run. The agent selected an evidence tool. Python calculated the answer and checked the route against the question. Answers refer to days 15–29.</p>
+<label class="sr" for="prompt">Select an operating question</label><select id="prompt"></select>
+<article aria-live="polite"><div id="tool"></div><p id="answer"></p><small id="source"></small></article>
+<a href="agent.json">Inspect the recorded calls</a> &nbsp;·&nbsp; <a href="replay.json">View the scorecard</a>
+</section>
+
+<section><h2>Decision for the pilot</h2>
+<p>Run the rule in parallel with current alerts for two weeks. A smaller queue can still cost more analyst time if the grouped reviews are hard to resolve. Measure both review minutes and missed handoffs before switching.</p>
+<dl>
+<dt>Before launch</dt><dd>Fleet Operations confirms site ownership and maintenance schedules. Keep existing incident alerts active and exclude known maintenance from the pilot.</dd>
+<dt>Daily review</dt><dd>Capacity Planning checks each burst for a shared cause and records a disposition for each machine. Escalate unresolved capacity risk to the site lead. Route parts requests through a separate hardware diagnosis.</dd>
+<dt>Stop rule</dt><dd>Revert to immediate review if a prolonged absence crosses the 20-minute target, an event cannot be reconciled, or a burst combines unrelated sites. The operations lead owns the restart decision.</dd>
+</dl>
+<p><a href="https://github.com/guhanp09/fleet-escalation-replay/blob/main/OPERATIONS.md">Rollout plan and status template ↗</a></p></section>
+<footer><strong>Data and limits</strong><p>37,780 events for 12,583 machines in one public Borg cluster. Removal records show a change in cluster membership. They do not establish an outage, a repair, customer impact or demand for a spare part. All thresholds, owners and follow-up steps are proposed for this exercise.</p>
+<p>Adapted from <a href="https://github.com/google/cluster-data/blob/master/ClusterData2011_2.md">Google ClusterData2011</a> by John Wilkes and Charles Reiss under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This independent analysis has no affiliation with Google.</p></footer>
+</main>
+</body></html>
