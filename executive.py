@@ -149,7 +149,7 @@ assert (
         left,
         425,
         right - left,
-        f"The 20-minute rule cuts simulated reviews by {diff:.1f}%. Waiting ten more minutes saves only {trial['reviews'] - slow['reviews']} extra reviews and puts {slow['long'] - slow['onTime']} prolonged absences past the deadline.",
+        f"The 20-minute rule with burst grouping cuts simulated reviews by {diff:.1f}%. Waiting ten more minutes saves only {trial['reviews'] - slow['reviews']} extra reviews and puts {slow['long'] - slow['onTime']} prolonged absences past the deadline.",
     )
     < 464
 )
