@@ -1,0 +1,139 @@
+{
+  "input": "2dbdeaf84cea4d9a437b58f156cb12e69b7e40527198cbd13187252391142270",
+  "model": "qwen3:4b",
+  "adk": "1.40.0",
+  "routes": [
+    {
+      "question": "How much review work would the proposed policy remove?",
+      "calls": [
+        {
+          "name": "review_volume",
+          "args": {},
+          "result": {
+            "source": "later.policies.20g.reviews",
+            "line": "Grouping bursts and waiting 20 minutes for isolated removals cuts simulated review openings from 5,077 to 1,601 (68.5%). Review time is unknown."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.policies.20g.reviews",
+      "line": "Grouping bursts and waiting 20 minutes for isolated removals cuts simulated review openings from 5,077 to 1,601 (68.5%). Review time is unknown."
+    },
+    {
+      "question": "What do we give up by waiting half an hour?",
+      "calls": [
+        {
+          "name": "deadline_risk",
+          "args": {},
+          "result": {
+            "source": "later.policies.30g.onTime",
+            "line": "A 30-minute timer saves another 106 reviews but leaves 584 of 595 prolonged absences outside the 20-minute target. Keep the shorter timer for the pilot."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.policies.30g.onTime",
+      "line": "A 30-minute timer saves another 106 reviews but leaves 584 of 595 prolonged absences outside the 20-minute target. Keep the shorter timer for the pilot."
+    },
+    {
+      "question": "How many bursts and machines do the grouped escalations cover?",
+      "calls": [
+        {
+          "name": "burst_detail",
+          "args": {},
+          "result": {
+            "source": "later.policies.20g.groups",
+            "line": "The burst override groups 749 removals into 20 reviews. It flags 11 prolonged cases within five minutes. Each removal still needs its own disposition."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.policies.20g.groups",
+      "line": "The burst override groups 749 removals into 20 reviews. It flags 11 prolonged cases within five minutes. Each removal still needs its own disposition."
+    },
+    {
+      "question": "How many events were excluded at the end of the comparison and why?",
+      "calls": [
+        {
+          "name": "data_limits",
+          "args": {},
+          "result": {
+            "source": "later.excluded",
+            "line": "The final six hours exclude 57 removals without a full observation period. Cluster departures have no failure or repair labels here. Verify with the service owner before ordering any parts."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.excluded",
+      "line": "The final six hours exclude 57 removals without a full observation period. Cluster departures have no failure or repair labels here. Verify with the service owner before ordering any parts."
+    },
+    {
+      "question": "Give me the queue size on day 26.",
+      "calls": [
+        {
+          "name": "daily_load",
+          "args": {
+            "day": 26
+          },
+          "result": {
+            "source": "later.days[11].policies.20g.reviews",
+            "line": "On day 26, 603 scored removals led to 124 modelled reviews, including 9 burst reviews. 48 absences exceeded six hours."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.days[11].policies.20g.reviews",
+      "line": "On day 26, 603 scored removals led to 124 modelled reviews, including 9 burst reviews. 48 absences exceeded six hours."
+    },
+    {
+      "question": "What happened to review volume on day 19?",
+      "calls": [
+        {
+          "name": "daily_load",
+          "args": {
+            "day": 19
+          },
+          "result": {
+            "source": "later.days[4].policies.20g.reviews",
+            "line": "On day 19, 527 scored removals led to 128 modelled reviews, including 0 burst reviews. 43 absences exceeded six hours."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.days[4].policies.20g.reviews",
+      "line": "On day 19, 527 scored removals led to 128 modelled reviews, including 0 burst reviews. 43 absences exceeded six hours."
+    },
+    {
+      "question": "Can you quantify the cost in late cases if we relax the timer to 30 minutes?",
+      "calls": [
+        {
+          "name": "deadline_risk",
+          "args": {},
+          "result": {
+            "source": "later.policies.30g.onTime",
+            "line": "A 30-minute timer saves another 106 reviews but leaves 584 of 595 prolonged absences outside the 20-minute target. Keep the shorter timer for the pilot."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.policies.30g.onTime",
+      "line": "A 30-minute timer saves another 106 reviews but leaves 584 of 595 prolonged absences outside the 20-minute target. Keep the shorter timer for the pilot."
+    },
+    {
+      "question": "Is it safe to order replacement parts from this evidence?",
+      "calls": [
+        {
+          "name": "data_limits",
+          "args": {},
+          "result": {
+            "source": "later.excluded",
+            "line": "The final six hours exclude 57 removals without a full observation period. Cluster departures have no failure or repair labels here. Verify with the service owner before ordering any parts."
+          }
+        }
+      ],
+      "state": "verified",
+      "source": "later.excluded",
+      "line": "The final six hours exclude 57 removals without a full observation period. Cluster departures have no failure or repair labels here. Verify with the service owner before ordering any parts."
+    }
+  ]
+}
