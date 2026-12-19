@@ -1,0 +1,2123 @@
+{
+  "events": 37780,
+  "machines": 12583,
+  "removals": 8957,
+  "openAtEnd": 97,
+  "source": {
+    "generation": "1416266798786000",
+    "sha256": "fc44b8d2b33a96a261382488789855be7a0ce338888c99930ff45cb592249664",
+    "url": "https://storage.googleapis.com/storage/v1/b/clusterdata-2011-2/o/machine_events%2Fpart-00000-of-00001.csv.gz"
+  },
+  "first": {
+    "excluded": 65,
+    "policies": {
+      "0": {
+        "sent": 3758,
+        "reviews": 3758,
+        "groups": 0,
+        "long": 687,
+        "onTime": 687,
+        "fastLong": 687,
+        "overrides": 0
+      },
+      "10": {
+        "sent": 2680,
+        "reviews": 2680,
+        "groups": 0,
+        "long": 687,
+        "onTime": 687,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "15": {
+        "sent": 2420,
+        "reviews": 2420,
+        "groups": 0,
+        "long": 687,
+        "onTime": 687,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "20": {
+        "sent": 1378,
+        "reviews": 1378,
+        "groups": 0,
+        "long": 687,
+        "onTime": 687,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "20g": {
+        "sent": 1482,
+        "reviews": 1375,
+        "groups": 6,
+        "long": 687,
+        "onTime": 687,
+        "fastLong": 2,
+        "overrides": 113
+      },
+      "30g": {
+        "sent": 1385,
+        "reviews": 1278,
+        "groups": 6,
+        "long": 687,
+        "onTime": 2,
+        "fastLong": 2,
+        "overrides": 113
+      },
+      "60g": {
+        "sent": 1298,
+        "reviews": 1191,
+        "groups": 6,
+        "long": 687,
+        "onTime": 2,
+        "fastLong": 2,
+        "overrides": 113
+      }
+    },
+    "days": [
+      {
+        "day": 1,
+        "policies": {
+          "0": {
+            "sent": 294,
+            "reviews": 294,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 37,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 199,
+            "reviews": 199,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 167,
+            "reviews": 167,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 93,
+            "reviews": 93,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 93,
+            "reviews": 93,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 87,
+            "reviews": 87,
+            "groups": 0,
+            "long": 37,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 80,
+            "reviews": 80,
+            "groups": 0,
+            "long": 37,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 2,
+        "policies": {
+          "0": {
+            "sent": 366,
+            "reviews": 366,
+            "groups": 0,
+            "long": 34,
+            "onTime": 34,
+            "fastLong": 34,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 193,
+            "reviews": 193,
+            "groups": 0,
+            "long": 34,
+            "onTime": 34,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 168,
+            "reviews": 168,
+            "groups": 0,
+            "long": 34,
+            "onTime": 34,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 97,
+            "reviews": 97,
+            "groups": 0,
+            "long": 34,
+            "onTime": 34,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 108,
+            "reviews": 98,
+            "groups": 1,
+            "long": 34,
+            "onTime": 34,
+            "fastLong": 0,
+            "overrides": 11
+          },
+          "30g": {
+            "sent": 92,
+            "reviews": 82,
+            "groups": 1,
+            "long": 34,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 11
+          },
+          "60g": {
+            "sent": 79,
+            "reviews": 69,
+            "groups": 1,
+            "long": 34,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 11
+          }
+        }
+      },
+      {
+        "day": 3,
+        "policies": {
+          "0": {
+            "sent": 340,
+            "reviews": 340,
+            "groups": 0,
+            "long": 31,
+            "onTime": 31,
+            "fastLong": 31,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 164,
+            "reviews": 164,
+            "groups": 0,
+            "long": 31,
+            "onTime": 31,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 139,
+            "reviews": 139,
+            "groups": 0,
+            "long": 31,
+            "onTime": 31,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 81,
+            "reviews": 81,
+            "groups": 0,
+            "long": 31,
+            "onTime": 31,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 124,
+            "reviews": 83,
+            "groups": 2,
+            "long": 31,
+            "onTime": 31,
+            "fastLong": 0,
+            "overrides": 43
+          },
+          "30g": {
+            "sent": 119,
+            "reviews": 78,
+            "groups": 2,
+            "long": 31,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 43
+          },
+          "60g": {
+            "sent": 110,
+            "reviews": 69,
+            "groups": 2,
+            "long": 31,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 43
+          }
+        }
+      },
+      {
+        "day": 4,
+        "policies": {
+          "0": {
+            "sent": 274,
+            "reviews": 274,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 35,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 189,
+            "reviews": 189,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 169,
+            "reviews": 169,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 85,
+            "reviews": 85,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 85,
+            "reviews": 85,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 80,
+            "reviews": 80,
+            "groups": 0,
+            "long": 35,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 72,
+            "reviews": 72,
+            "groups": 0,
+            "long": 35,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 5,
+        "policies": {
+          "0": {
+            "sent": 266,
+            "reviews": 266,
+            "groups": 0,
+            "long": 38,
+            "onTime": 38,
+            "fastLong": 38,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 192,
+            "reviews": 192,
+            "groups": 0,
+            "long": 38,
+            "onTime": 38,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 173,
+            "reviews": 173,
+            "groups": 0,
+            "long": 38,
+            "onTime": 38,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 93,
+            "reviews": 93,
+            "groups": 0,
+            "long": 38,
+            "onTime": 38,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 104,
+            "reviews": 91,
+            "groups": 1,
+            "long": 38,
+            "onTime": 38,
+            "fastLong": 0,
+            "overrides": 14
+          },
+          "30g": {
+            "sent": 93,
+            "reviews": 80,
+            "groups": 1,
+            "long": 38,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 14
+          },
+          "60g": {
+            "sent": 90,
+            "reviews": 77,
+            "groups": 1,
+            "long": 38,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 14
+          }
+        }
+      },
+      {
+        "day": 6,
+        "policies": {
+          "0": {
+            "sent": 211,
+            "reviews": 211,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 42,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 181,
+            "reviews": 181,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 172,
+            "reviews": 172,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 87,
+            "reviews": 87,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 87,
+            "reviews": 87,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 79,
+            "reviews": 79,
+            "groups": 0,
+            "long": 42,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 70,
+            "reviews": 70,
+            "groups": 0,
+            "long": 42,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 7,
+        "policies": {
+          "0": {
+            "sent": 182,
+            "reviews": 182,
+            "groups": 0,
+            "long": 30,
+            "onTime": 30,
+            "fastLong": 30,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 155,
+            "reviews": 155,
+            "groups": 0,
+            "long": 30,
+            "onTime": 30,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 145,
+            "reviews": 145,
+            "groups": 0,
+            "long": 30,
+            "onTime": 30,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 59,
+            "reviews": 59,
+            "groups": 0,
+            "long": 30,
+            "onTime": 30,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 59,
+            "reviews": 59,
+            "groups": 0,
+            "long": 30,
+            "onTime": 30,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 55,
+            "reviews": 55,
+            "groups": 0,
+            "long": 30,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 52,
+            "reviews": 52,
+            "groups": 0,
+            "long": 30,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 8,
+        "policies": {
+          "0": {
+            "sent": 254,
+            "reviews": 254,
+            "groups": 0,
+            "long": 71,
+            "onTime": 71,
+            "fastLong": 71,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 192,
+            "reviews": 192,
+            "groups": 0,
+            "long": 71,
+            "onTime": 71,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 185,
+            "reviews": 185,
+            "groups": 0,
+            "long": 71,
+            "onTime": 71,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 113,
+            "reviews": 113,
+            "groups": 0,
+            "long": 71,
+            "onTime": 71,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 124,
+            "reviews": 114,
+            "groups": 1,
+            "long": 71,
+            "onTime": 71,
+            "fastLong": 0,
+            "overrides": 11
+          },
+          "30g": {
+            "sent": 116,
+            "reviews": 106,
+            "groups": 1,
+            "long": 71,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 11
+          },
+          "60g": {
+            "sent": 112,
+            "reviews": 102,
+            "groups": 1,
+            "long": 71,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 11
+          }
+        }
+      },
+      {
+        "day": 9,
+        "policies": {
+          "0": {
+            "sent": 290,
+            "reviews": 290,
+            "groups": 0,
+            "long": 81,
+            "onTime": 81,
+            "fastLong": 81,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 211,
+            "reviews": 211,
+            "groups": 0,
+            "long": 81,
+            "onTime": 81,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 194,
+            "reviews": 194,
+            "groups": 0,
+            "long": 81,
+            "onTime": 81,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 81,
+            "onTime": 81,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 81,
+            "onTime": 81,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 121,
+            "reviews": 121,
+            "groups": 0,
+            "long": 81,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 116,
+            "reviews": 116,
+            "groups": 0,
+            "long": 81,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 10,
+        "policies": {
+          "0": {
+            "sent": 318,
+            "reviews": 318,
+            "groups": 0,
+            "long": 90,
+            "onTime": 90,
+            "fastLong": 90,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 243,
+            "reviews": 243,
+            "groups": 0,
+            "long": 90,
+            "onTime": 90,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 220,
+            "reviews": 220,
+            "groups": 0,
+            "long": 90,
+            "onTime": 90,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 159,
+            "reviews": 159,
+            "groups": 0,
+            "long": 90,
+            "onTime": 90,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 187,
+            "reviews": 154,
+            "groups": 1,
+            "long": 90,
+            "onTime": 90,
+            "fastLong": 2,
+            "overrides": 34
+          },
+          "30g": {
+            "sent": 182,
+            "reviews": 149,
+            "groups": 1,
+            "long": 90,
+            "onTime": 2,
+            "fastLong": 2,
+            "overrides": 34
+          },
+          "60g": {
+            "sent": 174,
+            "reviews": 141,
+            "groups": 1,
+            "long": 90,
+            "onTime": 2,
+            "fastLong": 2,
+            "overrides": 34
+          }
+        }
+      },
+      {
+        "day": 11,
+        "policies": {
+          "0": {
+            "sent": 277,
+            "reviews": 277,
+            "groups": 0,
+            "long": 67,
+            "onTime": 67,
+            "fastLong": 67,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 218,
+            "reviews": 218,
+            "groups": 0,
+            "long": 67,
+            "onTime": 67,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 196,
+            "reviews": 196,
+            "groups": 0,
+            "long": 67,
+            "onTime": 67,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 124,
+            "reviews": 124,
+            "groups": 0,
+            "long": 67,
+            "onTime": 67,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 124,
+            "reviews": 124,
+            "groups": 0,
+            "long": 67,
+            "onTime": 67,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 118,
+            "reviews": 118,
+            "groups": 0,
+            "long": 67,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 110,
+            "reviews": 110,
+            "groups": 0,
+            "long": 67,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 12,
+        "policies": {
+          "0": {
+            "sent": 314,
+            "reviews": 314,
+            "groups": 0,
+            "long": 63,
+            "onTime": 63,
+            "fastLong": 63,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 235,
+            "reviews": 235,
+            "groups": 0,
+            "long": 63,
+            "onTime": 63,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 201,
+            "reviews": 201,
+            "groups": 0,
+            "long": 63,
+            "onTime": 63,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 123,
+            "reviews": 123,
+            "groups": 0,
+            "long": 63,
+            "onTime": 63,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 123,
+            "reviews": 123,
+            "groups": 0,
+            "long": 63,
+            "onTime": 63,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 111,
+            "reviews": 111,
+            "groups": 0,
+            "long": 63,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 105,
+            "reviews": 105,
+            "groups": 0,
+            "long": 63,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 13,
+        "policies": {
+          "0": {
+            "sent": 216,
+            "reviews": 216,
+            "groups": 0,
+            "long": 36,
+            "onTime": 36,
+            "fastLong": 36,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 171,
+            "reviews": 171,
+            "groups": 0,
+            "long": 36,
+            "onTime": 36,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 159,
+            "reviews": 159,
+            "groups": 0,
+            "long": 36,
+            "onTime": 36,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 73,
+            "reviews": 73,
+            "groups": 0,
+            "long": 36,
+            "onTime": 36,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 73,
+            "reviews": 73,
+            "groups": 0,
+            "long": 36,
+            "onTime": 36,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 72,
+            "reviews": 72,
+            "groups": 0,
+            "long": 36,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 69,
+            "reviews": 69,
+            "groups": 0,
+            "long": 36,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 14,
+        "policies": {
+          "0": {
+            "sent": 156,
+            "reviews": 156,
+            "groups": 0,
+            "long": 32,
+            "onTime": 32,
+            "fastLong": 32,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 137,
+            "reviews": 137,
+            "groups": 0,
+            "long": 32,
+            "onTime": 32,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 132,
+            "reviews": 132,
+            "groups": 0,
+            "long": 32,
+            "onTime": 32,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 63,
+            "reviews": 63,
+            "groups": 0,
+            "long": 32,
+            "onTime": 32,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 63,
+            "reviews": 63,
+            "groups": 0,
+            "long": 32,
+            "onTime": 32,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 60,
+            "reviews": 60,
+            "groups": 0,
+            "long": 32,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 59,
+            "reviews": 59,
+            "groups": 0,
+            "long": 32,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      }
+    ]
+  },
+  "later": {
+    "excluded": 57,
+    "policies": {
+      "0": {
+        "sent": 5077,
+        "reviews": 5077,
+        "groups": 0,
+        "long": 595,
+        "onTime": 595,
+        "fastLong": 595,
+        "overrides": 0
+      },
+      "10": {
+        "sent": 3202,
+        "reviews": 3202,
+        "groups": 0,
+        "long": 595,
+        "onTime": 595,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "15": {
+        "sent": 2787,
+        "reviews": 2787,
+        "groups": 0,
+        "long": 595,
+        "onTime": 595,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "20": {
+        "sent": 1894,
+        "reviews": 1894,
+        "groups": 0,
+        "long": 595,
+        "onTime": 595,
+        "fastLong": 0,
+        "overrides": 0
+      },
+      "20g": {
+        "sent": 2330,
+        "reviews": 1601,
+        "groups": 20,
+        "long": 595,
+        "onTime": 595,
+        "fastLong": 11,
+        "overrides": 749
+      },
+      "30g": {
+        "sent": 2224,
+        "reviews": 1495,
+        "groups": 20,
+        "long": 595,
+        "onTime": 11,
+        "fastLong": 11,
+        "overrides": 749
+      },
+      "60g": {
+        "sent": 2132,
+        "reviews": 1403,
+        "groups": 20,
+        "long": 595,
+        "onTime": 11,
+        "fastLong": 11,
+        "overrides": 749
+      }
+    },
+    "days": [
+      {
+        "day": 15,
+        "policies": {
+          "0": {
+            "sent": 239,
+            "reviews": 239,
+            "groups": 0,
+            "long": 57,
+            "onTime": 57,
+            "fastLong": 57,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 188,
+            "reviews": 188,
+            "groups": 0,
+            "long": 57,
+            "onTime": 57,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 183,
+            "reviews": 183,
+            "groups": 0,
+            "long": 57,
+            "onTime": 57,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 111,
+            "reviews": 111,
+            "groups": 0,
+            "long": 57,
+            "onTime": 57,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 111,
+            "reviews": 111,
+            "groups": 0,
+            "long": 57,
+            "onTime": 57,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 105,
+            "reviews": 105,
+            "groups": 0,
+            "long": 57,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 101,
+            "reviews": 101,
+            "groups": 0,
+            "long": 57,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 16,
+        "policies": {
+          "0": {
+            "sent": 236,
+            "reviews": 236,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 37,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 195,
+            "reviews": 195,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 189,
+            "reviews": 189,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 106,
+            "reviews": 106,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 106,
+            "reviews": 106,
+            "groups": 0,
+            "long": 37,
+            "onTime": 37,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 101,
+            "reviews": 101,
+            "groups": 0,
+            "long": 37,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 93,
+            "reviews": 93,
+            "groups": 0,
+            "long": 37,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 17,
+        "policies": {
+          "0": {
+            "sent": 499,
+            "reviews": 499,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 42,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 312,
+            "reviews": 312,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 270,
+            "reviews": 270,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 184,
+            "reviews": 184,
+            "groups": 0,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 201,
+            "reviews": 184,
+            "groups": 1,
+            "long": 42,
+            "onTime": 42,
+            "fastLong": 0,
+            "overrides": 18
+          },
+          "30g": {
+            "sent": 175,
+            "reviews": 158,
+            "groups": 1,
+            "long": 42,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 18
+          },
+          "60g": {
+            "sent": 148,
+            "reviews": 131,
+            "groups": 1,
+            "long": 42,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 18
+          }
+        }
+      },
+      {
+        "day": 18,
+        "policies": {
+          "0": {
+            "sent": 292,
+            "reviews": 292,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 35,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 183,
+            "reviews": 183,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 158,
+            "reviews": 158,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 95,
+            "reviews": 95,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 95,
+            "reviews": 95,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 90,
+            "reviews": 90,
+            "groups": 0,
+            "long": 35,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 85,
+            "reviews": 85,
+            "groups": 0,
+            "long": 35,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 19,
+        "policies": {
+          "0": {
+            "sent": 527,
+            "reviews": 527,
+            "groups": 0,
+            "long": 43,
+            "onTime": 43,
+            "fastLong": 43,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 238,
+            "reviews": 238,
+            "groups": 0,
+            "long": 43,
+            "onTime": 43,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 187,
+            "reviews": 187,
+            "groups": 0,
+            "long": 43,
+            "onTime": 43,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 43,
+            "onTime": 43,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 43,
+            "onTime": 43,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 123,
+            "reviews": 123,
+            "groups": 0,
+            "long": 43,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 114,
+            "reviews": 114,
+            "groups": 0,
+            "long": 43,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 20,
+        "policies": {
+          "0": {
+            "sent": 337,
+            "reviews": 337,
+            "groups": 0,
+            "long": 52,
+            "onTime": 52,
+            "fastLong": 52,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 201,
+            "reviews": 201,
+            "groups": 0,
+            "long": 52,
+            "onTime": 52,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 172,
+            "reviews": 172,
+            "groups": 0,
+            "long": 52,
+            "onTime": 52,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 113,
+            "reviews": 113,
+            "groups": 0,
+            "long": 52,
+            "onTime": 52,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 140,
+            "reviews": 114,
+            "groups": 1,
+            "long": 52,
+            "onTime": 52,
+            "fastLong": 0,
+            "overrides": 27
+          },
+          "30g": {
+            "sent": 132,
+            "reviews": 106,
+            "groups": 1,
+            "long": 52,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 27
+          },
+          "60g": {
+            "sent": 128,
+            "reviews": 102,
+            "groups": 1,
+            "long": 52,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 27
+          }
+        }
+      },
+      {
+        "day": 21,
+        "policies": {
+          "0": {
+            "sent": 332,
+            "reviews": 332,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 35,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 176,
+            "reviews": 176,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 143,
+            "reviews": 143,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 93,
+            "reviews": 93,
+            "groups": 0,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 152,
+            "reviews": 89,
+            "groups": 2,
+            "long": 35,
+            "onTime": 35,
+            "fastLong": 1,
+            "overrides": 65
+          },
+          "30g": {
+            "sent": 151,
+            "reviews": 88,
+            "groups": 2,
+            "long": 35,
+            "onTime": 1,
+            "fastLong": 1,
+            "overrides": 65
+          },
+          "60g": {
+            "sent": 149,
+            "reviews": 86,
+            "groups": 2,
+            "long": 35,
+            "onTime": 1,
+            "fastLong": 1,
+            "overrides": 65
+          }
+        }
+      },
+      {
+        "day": 22,
+        "policies": {
+          "0": {
+            "sent": 204,
+            "reviews": 204,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 24,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 145,
+            "reviews": 145,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 129,
+            "reviews": 129,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 70,
+            "reviews": 70,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 70,
+            "reviews": 70,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 65,
+            "reviews": 65,
+            "groups": 0,
+            "long": 24,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 61,
+            "reviews": 61,
+            "groups": 0,
+            "long": 24,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 23,
+        "policies": {
+          "0": {
+            "sent": 329,
+            "reviews": 329,
+            "groups": 0,
+            "long": 40,
+            "onTime": 40,
+            "fastLong": 40,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 199,
+            "reviews": 199,
+            "groups": 0,
+            "long": 40,
+            "onTime": 40,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 174,
+            "reviews": 174,
+            "groups": 0,
+            "long": 40,
+            "onTime": 40,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 132,
+            "reviews": 132,
+            "groups": 0,
+            "long": 40,
+            "onTime": 40,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 132,
+            "reviews": 132,
+            "groups": 0,
+            "long": 40,
+            "onTime": 40,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 126,
+            "reviews": 126,
+            "groups": 0,
+            "long": 40,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 113,
+            "reviews": 113,
+            "groups": 0,
+            "long": 40,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 24,
+        "policies": {
+          "0": {
+            "sent": 317,
+            "reviews": 317,
+            "groups": 0,
+            "long": 33,
+            "onTime": 33,
+            "fastLong": 33,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 239,
+            "reviews": 239,
+            "groups": 0,
+            "long": 33,
+            "onTime": 33,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 221,
+            "reviews": 221,
+            "groups": 0,
+            "long": 33,
+            "onTime": 33,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 169,
+            "reviews": 169,
+            "groups": 0,
+            "long": 33,
+            "onTime": 33,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 172,
+            "reviews": 85,
+            "groups": 1,
+            "long": 33,
+            "onTime": 33,
+            "fastLong": 0,
+            "overrides": 88
+          },
+          "30g": {
+            "sent": 166,
+            "reviews": 79,
+            "groups": 1,
+            "long": 33,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 88
+          },
+          "60g": {
+            "sent": 166,
+            "reviews": 79,
+            "groups": 1,
+            "long": 33,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 88
+          }
+        }
+      },
+      {
+        "day": 25,
+        "policies": {
+          "0": {
+            "sent": 424,
+            "reviews": 424,
+            "groups": 0,
+            "long": 59,
+            "onTime": 59,
+            "fastLong": 59,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 324,
+            "reviews": 324,
+            "groups": 0,
+            "long": 59,
+            "onTime": 59,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 299,
+            "reviews": 299,
+            "groups": 0,
+            "long": 59,
+            "onTime": 59,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 257,
+            "reviews": 257,
+            "groups": 0,
+            "long": 59,
+            "onTime": 59,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 269,
+            "reviews": 120,
+            "groups": 3,
+            "long": 59,
+            "onTime": 59,
+            "fastLong": 3,
+            "overrides": 152
+          },
+          "30g": {
+            "sent": 262,
+            "reviews": 113,
+            "groups": 3,
+            "long": 59,
+            "onTime": 3,
+            "fastLong": 3,
+            "overrides": 152
+          },
+          "60g": {
+            "sent": 261,
+            "reviews": 112,
+            "groups": 3,
+            "long": 59,
+            "onTime": 3,
+            "fastLong": 3,
+            "overrides": 152
+          }
+        }
+      },
+      {
+        "day": 26,
+        "policies": {
+          "0": {
+            "sent": 603,
+            "reviews": 603,
+            "groups": 0,
+            "long": 48,
+            "onTime": 48,
+            "fastLong": 48,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 337,
+            "reviews": 337,
+            "groups": 0,
+            "long": 48,
+            "onTime": 48,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 270,
+            "reviews": 270,
+            "groups": 0,
+            "long": 48,
+            "onTime": 48,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 193,
+            "reviews": 193,
+            "groups": 0,
+            "long": 48,
+            "onTime": 48,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 446,
+            "reviews": 124,
+            "groups": 9,
+            "long": 48,
+            "onTime": 48,
+            "fastLong": 7,
+            "overrides": 331
+          },
+          "30g": {
+            "sent": 440,
+            "reviews": 118,
+            "groups": 9,
+            "long": 48,
+            "onTime": 7,
+            "fastLong": 7,
+            "overrides": 331
+          },
+          "60g": {
+            "sent": 430,
+            "reviews": 108,
+            "groups": 9,
+            "long": 48,
+            "onTime": 7,
+            "fastLong": 7,
+            "overrides": 331
+          }
+        }
+      },
+      {
+        "day": 27,
+        "policies": {
+          "0": {
+            "sent": 320,
+            "reviews": 320,
+            "groups": 0,
+            "long": 47,
+            "onTime": 47,
+            "fastLong": 47,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 195,
+            "reviews": 195,
+            "groups": 0,
+            "long": 47,
+            "onTime": 47,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 160,
+            "reviews": 160,
+            "groups": 0,
+            "long": 47,
+            "onTime": 47,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 112,
+            "reviews": 112,
+            "groups": 0,
+            "long": 47,
+            "onTime": 47,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 177,
+            "reviews": 112,
+            "groups": 3,
+            "long": 47,
+            "onTime": 47,
+            "fastLong": 0,
+            "overrides": 68
+          },
+          "30g": {
+            "sent": 170,
+            "reviews": 105,
+            "groups": 3,
+            "long": 47,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 68
+          },
+          "60g": {
+            "sent": 168,
+            "reviews": 103,
+            "groups": 3,
+            "long": 47,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 68
+          }
+        }
+      },
+      {
+        "day": 28,
+        "policies": {
+          "0": {
+            "sent": 205,
+            "reviews": 205,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 24,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 142,
+            "reviews": 142,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 63,
+            "reviews": 63,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 63,
+            "reviews": 63,
+            "groups": 0,
+            "long": 24,
+            "onTime": 24,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 56,
+            "reviews": 56,
+            "groups": 0,
+            "long": 24,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 54,
+            "reviews": 54,
+            "groups": 0,
+            "long": 24,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      },
+      {
+        "day": 29,
+        "policies": {
+          "0": {
+            "sent": 213,
+            "reviews": 213,
+            "groups": 0,
+            "long": 19,
+            "onTime": 19,
+            "fastLong": 19,
+            "overrides": 0
+          },
+          "10": {
+            "sent": 128,
+            "reviews": 128,
+            "groups": 0,
+            "long": 19,
+            "onTime": 19,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "15": {
+            "sent": 104,
+            "reviews": 104,
+            "groups": 0,
+            "long": 19,
+            "onTime": 19,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20": {
+            "sent": 68,
+            "reviews": 68,
+            "groups": 0,
+            "long": 19,
+            "onTime": 19,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "20g": {
+            "sent": 68,
+            "reviews": 68,
+            "groups": 0,
+            "long": 19,
+            "onTime": 19,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "30g": {
+            "sent": 62,
+            "reviews": 62,
+            "groups": 0,
+            "long": 19,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          },
+          "60g": {
+            "sent": 61,
+            "reviews": 61,
+            "groups": 0,
+            "long": 19,
+            "onTime": 0,
+            "fastLong": 0,
+            "overrides": 0
+          }
+        }
+      }
+    ]
+  }
+}
