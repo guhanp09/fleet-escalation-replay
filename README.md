@@ -1,6 +1,6 @@
 # Fleet Escalation Replay
 
-[Compare the rules](https://guhanp09.github.io/fleet-escalation-replay/) · [Pilot plan](OPERATIONS.md) · [Recorded agent calls](docs/agent.json) · [Source data](https://github.com/google/cluster-data/blob/master/ClusterData2011_2.md)
+[Compare the rules](https://guhanp09.github.io/fleet-escalation-replay/) · [One-page executive brief](docs/decision.pdf) · [Pilot plan](OPERATIONS.md) · [Recorded agent calls](docs/agent.json) · [Source data](https://github.com/google/cluster-data/blob/master/ClusterData2011_2.md)
 
 **Which machine removals warrant an immediate review?** A 20-minute timer with an early warning for bursts would open 1,601 reviews across 5,077 scored removals. A 30-minute timer saves only 106 additional reviews while delaying 584 prolonged absences past the proposed deadline. The decision is to test the 20-minute policy in shadow mode and measure analyst time before changing any live alerts.
 
@@ -29,6 +29,8 @@ python3.12 -m http.server 8030 --bind 127.0.0.1 --directory docs
 ~~~
 
 Open http://127.0.0.1:8030/. The fetch step calls the public Google Cloud Storage JSON API for metadata and a 347,211-byte gzip object. It pins the generation and validates a SHA-256 checksum before parsing. Re-run without --fetch to use that local copy. The browser uses only the committed aggregates. The raw trace stays outside Git.
+
+The optional printable brief reads the same scorecard. To regenerate it, install ReportLab 4.4.9 and run `python3.12 executive.py`.
 
 ## Decisions and assumptions
 
